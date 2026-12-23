@@ -11,5 +11,5 @@ Thanks for using Spotless Studios tools, datasets, and Apify actors.
 ## Quick Links
 
 - [Apify Store — Spotless Studios](https://apify.com/spotless_studios)
-- [Free 50-Row Samples & n8n Hub](https://gyyguguy.github.io/b2b-lead-datasets-and-n8n-workflows/)
+- [Free 50-Row Samples & n8n Hub](https://spotless-studios.github.io/b2b-lead-datasets-and-n8n-workflows/)
 - [Gumroad Storefront](https://spotlessstudio.gumroad.com)

@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://apify.com/spotless_studios">Apify Store (100+ Live Actors)</a> ·
-  <a href="https://gyyguguy.github.io/b2b-lead-datasets-and-n8n-workflows/">Free Sample Hub</a> ·
+  <a href="https://spotless-studios.github.io/b2b-lead-datasets-and-n8n-workflows/">Free Sample Hub</a> ·
   <a href="https://spotlessstudio.gumroad.com">Gumroad Storefront</a> ·
   <a href="mailto:spotless.studios.contact@gmail.com">Contact</a>
 </p>
@@ -36,8 +36,8 @@ Spotless Studios ships reliable, structured data pipelines and ready-to-import a
 
 ## Free Samples & Links
 
-- **Live Datasets & n8n Hub:** [gyyguguy.github.io/b2b-lead-datasets-and-n8n-workflows](https://gyyguguy.github.io/b2b-lead-datasets-and-n8n-workflows/)
-- **Sample CSVs & Workflows Repo:** [GYYGUGUY/b2b-lead-datasets-and-n8n-workflows](https://github.com/GYYGUGUY/b2b-lead-datasets-and-n8n-workflows)
+- **Live Datasets & n8n Hub:** [spotless-studios.github.io/b2b-lead-datasets-and-n8n-workflows](https://spotless-studios.github.io/b2b-lead-datasets-and-n8n-workflows/)
+- **Sample CSVs & Workflows Repo:** [Spotless-Studios/b2b-lead-datasets-and-n8n-workflows](https://github.com/Spotless-Studios/b2b-lead-datasets-and-n8n-workflows)
 - **Full CSV Packs & Bundles:** [spotlessstudio.gumroad.com](https://spotlessstudio.gumroad.com)
 - **Apify Store Profile:** [apify.com/spotless_studios](https://apify.com/spotless_studios)
 
