@@ -1,0 +1,32 @@
+name: Actor / Dataset Request
+description: Request a new Apify actor, n8n workflow, or B2B dataset
+title: "[Request]: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: Target website or data source
+      placeholder: https://example.com/directory
+    validations:
+      required: true
+  - type: textarea
+    id: fields
+    attributes:
+      label: Key fields needed
+      placeholder: Name, website, email, category, location...
+    validations:
+      required: true
+  - type: dropdown
+    id: format
+    attributes:
+      label: Preferred delivery
+      options:
+        - Apify Actor (Pay-Per-Event)
+        - One-time CSV Pack
+        - Recurring n8n / Webhook Feed
+        - Not sure yet
+  - type: textarea
+    id: context
+    attributes:
+      label: Use case / additional context

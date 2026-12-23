@@ -1,0 +1,28 @@
+name: Bug Report
+description: Report a bug in a Spotless Studios actor, dataset, or workflow
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: component
+    attributes:
+      label: Actor / Workflow / File
+      placeholder: e.g., shopify-partners-scraper
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly (redact any API tokens or secrets).
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Sample input / steps to reproduce
+      render: json
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
